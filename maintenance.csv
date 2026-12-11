@@ -1,0 +1,5 @@
+action_id,station,issue,action,status,due_date
+AC-001,Station 12,Recurring detection failure,Inspect sensor mount and positioning,Open,2026-12-08
+AC-002,Station 08,Unplanned stops,Check drive alignment,In Progress,2026-12-10
+AC-003,Station 04,Changeover variability,Standardize changeover checklist,Closed,2026-12-05
+AC-004,Station 16,Material feeding,Verify feeder setup,Open,2026-12-15
